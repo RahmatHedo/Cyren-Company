@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyren Perfume Contact</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  
+    <nav class="navbar navbar-expand">
+        <a class="navbar-brand" href="index.html">CYREN</a>
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="about.html">About</a>
+            <a class="nav-link" href="services.html">Product</a>
+            <a class="nav-link" href="contact.html">Contact</a>
+            <a class="nav-link nav-login" href="#">Login</a>
+        </div>
+    </nav>
+
+    <h2 class="title-page">Hubungi Kami</h2>
+
+    <div class="contact-container">
+        <input type="text" id="name" class="input-box" placeholder="Nama Anda *">
+        <input type="email" id="email" class="input-box" placeholder="Email Anda *">
+        <textarea id="message" class="input-box" rows="4" placeholder="Pesan Anda *"></textarea>
+
+        <button class="btn-send" onclick="sendMessage()">KIRIM PESAN</button>
+
+        <div class="info">
+            <p>Jl. Persada Indralaya, Ogan Ilir</p>
+            <p>0821-8196-3893</p>
+            <p>support@cyrenperfume.com</p>
+        </div>
+    </div>
+
+    
+    <script>
+        function sendMessage() {
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let message = document.getElementById("message").value.trim();
+
+            if (name === "" || email === "" || message === "") {
+                alert("Silakan isi semua kolom wajib terlebih dahulu.");
+            } else {
+                alert("Pesan berhasil dikirim! Terima kasih telah menghubungi Cyren.");
+            }
+        }
+    </script>
+
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+
+</body>
+</html>

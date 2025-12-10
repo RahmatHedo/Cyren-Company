@@ -1,0 +1,90 @@
+    body {
+            background: #0c0c0c;
+            color: #eee;
+            font-family: "Poppins", sans-serif;
+        }
+
+    
+        .navbar {
+            background: #0c0c0c !important;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.18);
+            padding: 1rem 2.5rem;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: #ffd700 !important;
+            letter-spacing: 2px;
+        }
+
+        .nav-link {
+            color: #ddd !important;
+            margin: 0 8px;
+            padding: 5px 12px !important;
+            border-radius: 4px;
+            transition: 0.25s;
+        }
+        .nav-link:hover {
+            background: rgba(255, 215, 0, 0.15);
+            color: #ffd700 !important;
+        }
+
+        .nav-login {
+            background: linear-gradient(45deg, #ffd700, #b8930b);
+            color: #000 !important;
+            font-weight: 600;
+            border-radius: 4px;
+            padding: 7px 14px !important;
+            box-shadow: 0 0 8px rgba(255,215,0,0.4);
+        }
+        .nav-login:hover {
+            background: #fff;
+            box-shadow: 0 0 12px #fff;
+        }
+
+
+        h2 {
+            color: #ffd700;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+        }
+
+        .section-box {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,215,0,0.08);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 35px;
+        }
+
+
+        .team-card {
+            background: rgba(255,255,255,0.05) !important;
+            border: 1px solid rgba(255,215,0,0.1) !important;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .team-card:hover {
+            box-shadow: 0 0 18px rgba(255,215,0,0.28);
+            transform: translateY(-3px);
+        }
+
+        .team-card img {
+            border-radius: 10px 10px 0 0;
+        }
+
+        .card-title {
+            color: #ffd700;
+            font-weight: 600;
+        }
+
+        .footer {
+            text-align: center;
+            opacity: 0.7;
+            font-size: .8rem;
+            padding: 20px;
+            border-top: 1px solid rgba(255,215,0,0.15);
+            margin-top: 60px;
+        }
